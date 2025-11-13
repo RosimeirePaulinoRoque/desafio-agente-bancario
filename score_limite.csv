@@ -1,0 +1,5 @@
+score_min,score_max,limite_maximo_aprovado
+0,300,500.00
+301,600,2000.00
+601,800,8000.00
+801,1000,25000.00

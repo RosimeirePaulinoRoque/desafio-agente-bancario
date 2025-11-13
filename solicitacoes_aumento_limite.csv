@@ -1,0 +1,4 @@
+cpf_cliente,data_hora_solicitacao,limite_atual,novo_limite_solicitado,status_pedido
+111.222.333-44,2025-11-13T18:59:18.207730,5000.0,7500.0,aprovado
+111.222.333-44,2025-11-13T18:59:59.979376,5000.0,9000.0,rejeitado
+222.333.444-55,2025-11-13T19:06:05.840318,1500.0,3000.0,rejeitado
