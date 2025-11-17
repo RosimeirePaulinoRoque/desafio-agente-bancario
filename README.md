@@ -124,10 +124,7 @@ Redirecionamento automático para reavaliação
 Desenvolvida com Streamlit
 
 🧩 4. Desafios e Soluções
-🐍 Ambiente Python
-
-Problema: Instalação do langchain falhando devido ao pyarrow com Python 3.14
-Solução: Trocar para Python 3.11 → dependências instalaram corretamente.
+API Câmbio (apanhei aqui srsrsr)
 
 🔁 Loops Infinitos no Grafo
 
@@ -271,3 +268,4 @@ Persistência de dados real
 Integração com API externa
 
 Solução completa ponta a ponta
+
