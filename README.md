@@ -265,7 +265,11 @@ Fluxo de chat controlado, sem LLMs
 
 Persistência de dados real
 
+
+API: http://localhost:8000/docs#/default/chat_endpoint_chat_post
+
 Integração com API externa
 
 Solução completa ponta a ponta
+
 
